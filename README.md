@@ -34,6 +34,7 @@ Desenvolvido para aprender integração com APIs de linguagem.
 - **Linguagens:** TypeScript, JavaScript (ES6+), Python, PHP, SQL.
 - **Front-end:** React, Next.js, Tailwind CSS, SCSS, Figma.
 - **Back-end & Cloud:** Node.js, PostgreSQL, Supabase, MySQL.
+- **IAs e LLMs:** Gemini, ChatGPT, Claude, Antigravity IDE, Notebook LLM.
 
 ---
 

@@ -39,7 +39,7 @@ Desenvolvido para aprender integração com APIs de linguagem.
 ---
 
 ### 📫 Vamos nos conectar?
-- **GitHub de Estudos:** [[github.com/jusceliadesouza](https://github.com/jusceliadesouza)]
+- **GitHub de Estudos:** [github.com/jusceliadesouza](https://github.com/jusceliadesouza)
 - **LinkedIn:** [linkedin.com/in/jusceliadesouza](https://linkedin.com/in/jusceliadesouza)
 - **Portfólio:** [dev.jusceliadesouza.com.br](https://www.jusceliadesouza.com.br)
 - **E-mail:** [dev@jusceliadesouza.com.br](mailto:dev@jusceliadesouza.com.br)

@@ -18,7 +18,7 @@ Sou desenvolvedora focada em construir interfaces de alta performance que transf
 Vibração (mm/s), temperatura e RPM de 4 máquinas diferentes, com alertas de status,
 gráficos de série temporal dos últimos 30 dias e indicador de saúde por ativo.
 **Stack:** _React_ · _Vite_ · _Tailwind CSS_ · _Chart.js_
-* **Proposta Flex:** Sistema SaaS para criação e gestão de propostas comerciais voltado a autônomos e
+* **Cadência:** Sistema SaaS para criação e gestão de propostas comerciais voltado a autônomos e
 pequenas empresas. Multi-tenancy, CRUD de clientes e produtos, link público de aprovação
 e integração com WhatsApp. Desenvolvido fora da stack principal para exercitar PHP,
 MySQL e modelagem relacional.
